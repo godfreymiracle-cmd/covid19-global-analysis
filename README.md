@@ -68,7 +68,7 @@ The raw dataset is not included in this repository.
 ## Visuals
 
 ### Top 10 countries by reported cases
-![Top 10 cases](images/top10_cases.png)
+![Top 10 cases](Images/top10_cases.png)
 
 ### Top 10 countries by reported deaths
 ![Top 10 deaths](Images/top10_deaths.png)
