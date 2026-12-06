@@ -71,21 +71,21 @@ The raw dataset is not included in this repository.
 ![Top 10 cases](images/top10_cases.png)
 
 ### Top 10 countries by reported deaths
-![Top 10 deaths](images/top10_deaths.png)
+![Top 10 deaths](Images/top10_deaths.png)
 
 ### Global daily reported cases
-![Daily cases](images/daily_cases.png)
+![Daily cases](Images/daily_cases.png)
 
 ### Monthly global deaths
-![Monthly deaths](images/monthly_deaths.png)
+![Monthly deaths](Images/monthly_deaths.png)
 
 ### Monthly cases vs monthly deaths
-![Cases vs deaths](images/cases_vs_deaths.png)
+![Cases vs deaths](Images/cases_vs_deaths.png)
 
 ### Top 10 countries by cases per 100,000 people
-![Cases per 100k](images/cases_per_100k_country.png)
+![Cases per 100k](Images/cases_per_100k_country.png)
 
-More charts are in the [images](images) folder.
+More charts are in the [Images](Images) folder.
 
 ## Assumptions and Limitations
 
